@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 650" width="980" height="650" role="img" aria-labelledby="title2 desc2">
+  <title id="title2">公理分界与“历史动力学”三百年思想谱系图</title>
+  <desc id="desc2">展示宗教改革时期有限能否容纳无限的公理分界、历史动力学三特征、科克尤斯至厄廷格的两百年共同树干、蒂宾根分叉后的哲学唯心论、大学批判救赎史与正统校正三条河道，以及埃里克·索尔的真实历史坐标。</desc>
+  <defs>
+    <style>
+      .serif { font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif; }
+      .sans { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, sans-serif; }
+      .latin { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+      .title { font-size: 19px; font-weight: 700; fill: #1A232E; letter-spacing: 0.5px; }
+      .sec-label { font-size: 11.5px; font-weight: 700; letter-spacing: 0.5px; }
+      .box-title { font-size: 13.5px; font-weight: 700; }
+      .body { font-size: 11.3px; fill: #2E3842; }
+      .small { font-size: 10.4px; fill: #52606D; }
+      .badge { font-size: 10.5px; font-weight: 700; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8C2D2D"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8A5A19"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1E5647"/>
+    </marker>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1A232E" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="6" y="6" width="968" height="638" rx="14" fill="#FCFBF8" stroke="#DDD6C7" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="490" y="38" text-anchor="middle" class="serif title">公理分界与“历史动力学”的三百年思想谱系</text>
+  <line x1="270" y1="49" x2="710" y2="49" stroke="#D8CEBC" stroke-width="1"/>
+
+  <!-- LAYER 1: REFORMATION AXIOM SPLIT -->
+  <!-- Left: Reformed Axiom -->
+  <g filter="url(#sh)">
+    <rect x="28" y="64" width="320" height="104" rx="10" fill="#F2F5F9" stroke="#9EB4CC" stroke-width="1.4"/>
+  </g>
+  <text x="44" y="85" class="sans sec-label" fill="#334E68">改革宗公理 · 清晰边界路线</text>
+  <text x="44" y="106" class="latin" font-size="13" font-weight="700" fill="#1E3A5F">finitum non capax infiniti</text>
+  <text x="234" y="106" class="sans" font-size="11.5" font-weight="700" fill="#1E3A5F">有限不能容纳无限</text>
+  <text x="44" y="128" class="sans small">有限可作忠实记号与预表，但不实质装载无限</text>
+  <text x="44" y="146" class="sans small">新约实底降临后，旧约外在形式功成身退</text>
+  <text x="44" y="161" class="sans small" fill="#1E3A5F" font-weight="700">➔ 荷兰—普林斯顿圣约神学（霍志恒）</text>
+
+  <!-- VS Badge -->
+  <circle cx="372" cy="116" r="15" fill="#EDE7DB" stroke="#C5B9A3" stroke-width="1"/>
+  <text x="372" y="120" text-anchor="middle" class="serif" font-size="11" font-weight="700" fill="#5A4D38">分界</text>
+
+  <!-- Right: Lutheran / Swabian-Erlangen Axiom + 3 Dynamics Features -->
+  <g filter="url(#sh)">
+    <rect x="396" y="64" width="556" height="104" rx="10" fill="#FAF1F1" stroke="#D19797" stroke-width="1.5"/>
+  </g>
+  <text x="412" y="85" class="sans sec-label" fill="#8C2D2D">路德宗（施瓦本—埃朗根）公理 · 催生“历史动力学”</text>
+  <text x="412" y="106" class="latin" font-size="13" font-weight="700" fill="#8C2D2D">finitum capax infiniti</text>
+  <text x="568" y="106" class="sans" font-size="11.5" font-weight="700" fill="#8C2D2D">有限能容纳无限（道成肉身：无限驻留并撑破有限容器）</text>
+
+  <!-- Three Feature Pills -->
+  <rect x="412" y="119" width="166" height="38" rx="6" fill="#FFFFFF" stroke="#DFB2B2" stroke-width="1"/>
+  <text x="495" y="135" text-anchor="middle" class="sans badge" fill="#8C2D2D">① 内在势能驱动</text>
+  <text x="495" y="150" text-anchor="middle" class="sans" font-size="9.8" fill="#5F3535">无限生命撑破狭隘载体</text>
+
+  <rect x="590" y="119" width="166" height="38" rx="6" fill="#FFFFFF" stroke="#DFB2B2" stroke-width="1"/>
+  <text x="673" y="135" text-anchor="middle" class="sans badge" fill="#8C2D2D">② 破旧立新承接</text>
+  <text x="673" y="150" text-anchor="middle" class="sans" font-size="9.8" fill="#5F3535">旧形态破而真生命不废</text>
+
+  <rect x="768" y="119" width="168" height="38" rx="6" fill="#FFFFFF" stroke="#DFB2B2" stroke-width="1"/>
+  <text x="852" y="135" text-anchor="middle" class="sans badge" fill="#8C2D2D">③ 终极相称推进</text>
+  <text x="852" y="150" text-anchor="middle" class="sans" font-size="9.8" fill="#5F3535">拉向有限与荣耀相称的终局</text>
+
+  <!-- Arrow down from Lutheran Axiom to Trunk -->
+  <line x1="674" y1="168" x2="674" y2="188" stroke="#8C2D2D" stroke-width="1.8" marker-end="url(#arr-crimson)"/>
+
+  <!-- LAYER 2: 200-YEAR SHARED SWABIAN TRUNK -->
+  <rect x="28" y="192" width="924" height="122" rx="10" fill="#FBF7EE" stroke="#DFC796" stroke-width="1.3"/>
+  <text x="44" y="212" class="sans sec-label" fill="#7A4F13">两百年共同树干：动力学引擎逐代装配（17–18 世纪）</text>
+
+  <!-- Step 1 Node -->
+  <g filter="url(#sh)">
+    <rect x="44" y="223" width="272" height="78" rx="7" fill="#FFFFFF" stroke="#D4B577" stroke-width="1.2"/>
+  </g>
+  <text x="58" y="242" class="serif box-title" fill="#6D4510">第一步 · 科克尤斯 → 本革尔</text>
+  <text x="58" y="260" class="sans small">五重渐进废除 · 神圣经纶 · 圣子→圣父国度</text>
+  <text x="58" y="276" class="sans small">“教育—终末”底色（保罗训蒙师傅 vs 启蒙）</text>
+  <text x="58" y="292" class="sans badge" fill="#8A5A19">装配：② 破旧立新承接 ＋ ③ 终极定向推进</text>
+
+  <line x1="318" y1="262" x2="344" y2="262" stroke="#8A5A19" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+  <!-- Step 2 Node -->
+  <g filter="url(#sh)">
+    <rect x="348" y="223" width="286" height="78" rx="7" fill="#FFFFFF" stroke="#D4B577" stroke-width="1.2"/>
+  </g>
+  <text x="362" y="242" class="serif box-title" fill="#6D4510">第二步 · 厄廷格（施瓦本敬虔派）</text>
+  <text x="362" y="260" class="sans small">“有形之体乃神一切作为之归宿”(<tspan class="latin">Leiblichkeit</tspan>)</text>
+  <text x="362" y="276" class="sans small">真理是整体 · 终极理念：神的国度 (<tspan class="latin">Königreich</tspan>)</text>
+  <text x="362" y="292" class="sans badge" fill="#8A5A19">装配：① 内在势能驱动（灵必向外取得形体）</text>
+
+  <line x1="636" y1="262" x2="662" y2="262" stroke="#8C2D2D" stroke-width="1.8" marker-end="url(#arr-crimson)"/>
+
+  <!-- Crisis / Bifurcation Gate -->
+  <g filter="url(#sh)">
+    <rect x="666" y="223" width="270" height="78" rx="7" fill="#FAF0F0" stroke="#C97C7C" stroke-width="1.4"/>
+  </g>
+  <text x="801" y="242" text-anchor="middle" class="serif box-title" fill="#8C2D2D">关键暗礁 · 蒂宾根百年分岔口</text>
+  <text x="801" y="261" text-anchor="middle" class="sans small" fill="#632626">若将“无限充满有限”理解为自然连续涌流，</text>
+  <text x="801" y="277" text-anchor="middle" class="sans small" fill="#632626">创造主与受造界的永恒鸿沟即告松动：</text>
+  <text x="801" y="293" text-anchor="middle" class="sans badge" fill="#8C2D2D">核心难题：如何“既真实充满，又绝对超越”？</text>
+
+  <!-- BIFURCATION ARROWS from Crisis Gate to 3 Rivers -->
+  <!-- Left branch to Hegel -->
+  <path d="M 730 301 C 730 330, 178 318, 178 352" fill="none" stroke="#8C2D2D" stroke-width="1.6" marker-end="url(#arr-crimson)"/>
+  <!-- Center branch to Hofmann / Althaus / Cullmann -->
+  <path d="M 801 301 C 801 328, 490 322, 490 352" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arr-dark)"/>
+  <!-- Right branch to Delitzsch/Schlatter -> Sauer -->
+  <path d="M 870 301 C 870 326, 804 326, 804 352" fill="none" stroke="#1E5647" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- LAYER 3: THREE DIVERGING RIVERS (19th-20th Century) -->
+
+  <!-- RIVER A: Philosophy (Hegel / Schelling) -->
+  <g filter="url(#sh)">
+    <rect x="28" y="356" width="292" height="252" rx="10" fill="#FDF6F6" stroke="#D5A3A3" stroke-width="1.3"/>
+  </g>
+  <rect x="28" y="356" width="292" height="40" rx="10" fill="#9E3B3B"/>
+  <rect x="28" y="382" width="292" height="14" fill="#9E3B3B"/>
+  <text x="174" y="376" text-anchor="middle" class="serif box-title" fill="#FFFFFF">支脉一 · 德国古典哲学</text>
+  <text x="174" y="391" text-anchor="middle" class="sans" font-size="10" fill="#FCE5E5">黑格尔 · 谢林（蒂宾根神学院）</text>
+
+  <text x="44" y="420" class="sans body" font-weight="700" fill="#8C2D2D">拆毁超越界线 → 哲学自转引擎</text>
+  <text x="44" y="442" class="sans small">• 剥离神与受造界的无限鸿沟</text>
+  <text x="44" y="462" class="sans small">• 无需神自上而下介入，靠逻辑必然自演</text>
+  <text x="44" y="482" class="sans small">• 将罪与分裂吸收为通往自由的必要台阶</text>
+  <text x="44" y="502" class="sans small">• 终局落在历史内部的伦理市民生活与国家</text>
+
+  <rect x="44" y="524" width="260" height="68" rx="6" fill="#FFFFFF" stroke="#E4BFBF" stroke-width="1"/>
+  <text x="174" y="544" text-anchor="middle" class="sans badge" fill="#8C2D2D">动力学诊断</text>
+  <text x="174" y="563" text-anchor="middle" class="sans small">保留了“内在穿透外在”的结构同构，</text>
+  <text x="174" y="580" text-anchor="middle" class="sans small">却将救赎史扭转为历史内在的“荣耀神学”</text>
+
+  <!-- RIVER B: University Heilsgeschichte (Hofmann -> Althaus / Cullmann) -->
+  <g filter="url(#sh)">
+    <rect x="342" y="356" width="296" height="252" rx="10" fill="#F4F6F9" stroke="#A7B8CA" stroke-width="1.3"/>
+  </g>
+  <rect x="342" y="356" width="296" height="40" rx="10" fill="#3B536E"/>
+  <rect x="342" y="382" width="296" height="14" fill="#3B536E"/>
+  <text x="490" y="376" text-anchor="middle" class="serif box-title" fill="#FFFFFF">支脉二 · 大学救赎史的拉扯与收缩</text>
+  <text x="490" y="391" text-anchor="middle" class="sans" font-size="10" fill="#DDE8F3">霍夫曼（19世纪）→ 阿尔特豪斯 / 库尔曼（20世纪）</text>
+
+  <rect x="356" y="408" width="268" height="86" rx="6" fill="#FFFFFF" stroke="#C5D2DF" stroke-width="1"/>
+  <text x="368" y="427" class="sans badge" fill="#1E3A5F">第三步 · 霍夫曼（埃朗根定型）</text>
+  <text x="368" y="446" class="sans small">• 历史即“活预言”，基督为历史中点与尺度</text>
+  <text x="368" y="464" class="sans small">• 拒黑格尔理性国家，守真实末世 (<tspan class="latin">eschaton</tspan>)</text>
+  <text x="368" y="482" class="sans small" fill="#8C2D2D">• 软肋：三一神观留唯心尾影，偏离刑罚代赎</text>
+
+  <line x1="490" y1="494" x2="490" y2="512" stroke="#475569" stroke-width="1.4" marker-end="url(#arr-dark)"/>
+
+  <rect x="356" y="516" width="268" height="78" rx="6" fill="#FFFFFF" stroke="#C5D2DF" stroke-width="1"/>
+  <text x="368" y="535" class="sans badge" fill="#334E68">二十世纪大学派（高等批判下的收缩）</text>
+  <text x="368" y="554" class="sans small">• <tspan font-weight="700">阿尔特豪斯</tspan>：认启 20 字面义，却判先知弄错</text>
+  <text x="368" y="572" class="sans small">• <tspan font-weight="700">库尔曼</tspan>：以 D-Day/V-Day 复兴救赎史，</text>
+  <text x="378" y="587" class="sans small">抗布尔特曼，但放弃前千禧年地上过渡国度</text>
+
+  <!-- RIVER C: Orthodox Resolution (Delitzsch/Schlatter -> Sauer) -->
+  <g filter="url(#sh)">
+    <rect x="660" y="356" width="292" height="252" rx="10" fill="#F2F9F6" stroke="#7EB3A2" stroke-width="1.6"/>
+  </g>
+  <rect x="660" y="356" width="292" height="40" rx="10" fill="#1E5647"/>
+  <rect x="660" y="382" width="292" height="14" fill="#1E5647"/>
+  <text x="806" y="376" text-anchor="middle" class="serif box-title" fill="#FFFFFF">支脉三 · 正统重划边界与索尔渡槽</text>
+  <text x="806" y="391" text-anchor="middle" class="sans" font-size="10" fill="#D5F1E8">在“真实充满”与“绝对超越”间装上制动阀</text>
+
+  <rect x="674" y="408" width="264" height="92" rx="6" fill="#FFFFFF" stroke="#9FC9BB" stroke-width="1.1"/>
+  <text x="686" y="427" class="sans badge" fill="#1E5647">前辈大学防线：德里奇 · 贝克 · 赞恩 · 施拉特</text>
+  <text x="686" y="446" class="sans small">① <tspan font-weight="700" fill="#1E5647">自由立约作为</tspan> 取代自然涌流</text>
+  <text x="698" y="461" class="sans small">（三一神永恒自足，绝不依赖历史完善）</text>
+  <text x="686" y="479" class="sans small">② <tspan font-weight="700" fill="#1E5647">十架代赎与复活再造</tspan> 取代平滑演化</text>
+  <text x="698" y="494" class="sans small">（旧造经审判打破，再凭圣灵大能荣化）</text>
+
+  <line x1="806" y1="500" x2="806" y2="518" stroke="#1E5647" stroke-width="1.7" marker-end="url(#arr-emerald)"/>
+
+  <rect x="674" y="522" width="264" height="72" rx="6" fill="#E4F4EE" stroke="#539481" stroke-width="1.3"/>
+  <text x="686" y="540" class="sans badge" fill="#143D32">埃里克·索尔（维登内斯特 · 跨语境渡槽）</text>
+  <text x="686" y="558" class="sans small">非孤立集大成者：承接前辈防线＋弟兄会全备默示</text>
+  <text x="686" y="574" class="sans small">与瓦恩斯宣教传统，经 G. H. 朗英译本将德语</text>
+  <text x="686" y="588" class="sans small">动力学总览传入英美与中文教会</text>
+
+  <!-- Subtle Footer Note -->
+  <text x="490" y="632" text-anchor="middle" class="sans" font-size="10" fill="#7B8794">注：同一棵“科克尤斯 → 本革尔 → 厄廷格”树干在蒂宾根分岔；索尔的历史坐标位于右下方正统救赎史与自由教会宣教的交汇处。</text>
+</svg>

@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 570" width="980" height="570" role="img" aria-labelledby="title1 desc1">
+  <title id="title1">索尔动态国度观的概念结构图</title>
+  <desc id="desc1">对比外在分段安排与索尔的三重张力推进：太初创造与亚当堕落前提，及堕落后旧约神治、基督与圣灵隐藏得胜、荣耀国度与新天新地三重国度形态及其内在张力。</desc>
+  <defs>
+    <style>
+      .serif { font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif; }
+      .sans { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, sans-serif; }
+      .latin { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+      .title { font-size: 19px; font-weight: 700; fill: #1A232E; letter-spacing: 0.5px; }
+      .subtitle { font-size: 12px; fill: #5A6572; }
+      .sec-label { font-size: 11.5px; font-weight: 700; letter-spacing: 0.6px; }
+      .box-title { font-size: 14px; font-weight: 700; }
+      .box-sub { font-size: 11.5px; font-weight: 600; }
+      .body { font-size: 11.5px; fill: #2E3842; }
+      .small { font-size: 10.5px; fill: #52606D; }
+      .badge { font-size: 10.5px; font-weight: 700; }
+      .arrow-lbl { font-size: 10.5px; font-weight: 700; fill: #8C2D2D; }
+      .arrow-sub { font-size: 9.8px; fill: #6B3030; }
+    </style>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#8C2D2D"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#9A6B22"/>
+    </marker>
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1A232E" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="6" y="6" width="968" height="558" rx="14" fill="#FCFBF8" stroke="#DDD6C7" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <text x="490" y="38" text-anchor="middle" class="serif title">索尔动态国度观的概念结构：从“外在分段”到“三重张力推进”</text>
+  <line x1="250" y1="49" x2="730" y2="49" stroke="#D8CEBC" stroke-width="1"/>
+
+  <!-- TOP BAND: Two kinds of "Dynamic" -->
+  <!-- Left: Static external arrangement -->
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="64" width="418" height="84" rx="9" fill="#F4F6F8" stroke="#CBD5E1" stroke-width="1.2"/>
+  </g>
+  <text x="44" y="84" class="sans sec-label" fill="#475569">对照甲 · 外在分段安排（静态日程表）</text>
+  <rect x="44" y="95" width="76" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="82" y="111" text-anchor="middle" class="sans small" fill="#334155">时代一</text>
+  <line x1="122" y1="107" x2="178" y2="107" stroke="#64748B" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arr-slate)"/>
+  <text x="150" y="102" text-anchor="middle" class="sans" font-size="9.5" fill="#64748B">外部切换</text>
+  <rect x="182" y="95" width="76" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="220" y="111" text-anchor="middle" class="sans small" fill="#334155">时代二</text>
+  <line x1="260" y1="107" x2="316" y2="107" stroke="#64748B" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arr-slate)"/>
+  <text x="288" y="102" text-anchor="middle" class="sans" font-size="9.5" fill="#64748B">外部切换</text>
+  <rect x="320" y="95" width="76" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="358" y="111" text-anchor="middle" class="sans small" fill="#334155">时代三</text>
+  <text x="44" y="138" class="sans small">仅有时间先后次序，阶段之间缺乏内在撕裂、转化与必然张力</text>
+
+  <!-- Right: Sauer's Macro Motto -->
+  <g filter="url(#card-shadow)">
+    <rect x="466" y="64" width="486" height="84" rx="9" fill="#FAF2F2" stroke="#D9A7A7" stroke-width="1.2"/>
+  </g>
+  <text x="482" y="84" class="sans sec-label" fill="#8C2D2D">对照乙 · 索尔宏观总纲（单轴救赎史引擎）</text>
+  <rect x="482" y="94" width="120" height="28" rx="5" fill="#FFFFFF" stroke="#C9A25B" stroke-width="1.1"/>
+  <text x="542" y="112" text-anchor="middle" class="sans small" fill="#784E14"><tspan font-weight="700">权能国度</tspan> (<tspan class="latin">Elohim</tspan>)</text>
+  <line x1="604" y1="108" x2="636" y2="108" stroke="#8C2D2D" stroke-width="1.6" marker-end="url(#arr-crimson)"/>
+  <rect x="640" y="94" width="124" height="28" rx="5" fill="#FFFFFF" stroke="#8C2D2D" stroke-width="1.1"/>
+  <text x="702" y="112" text-anchor="middle" class="sans small" fill="#8C2D2D"><tspan font-weight="700">恩典国度</tspan> (<tspan class="latin">Jehovah</tspan>)</text>
+  <line x1="766" y1="108" x2="798" y2="108" stroke="#8C2D2D" stroke-width="1.6" marker-end="url(#arr-crimson)"/>
+  <rect x="802" y="94" width="136" height="28" rx="5" fill="#FFFFFF" stroke="#1E5647" stroke-width="1.1"/>
+  <text x="870" y="112" text-anchor="middle" class="sans small" fill="#1E5647"><tspan font-weight="700">荣耀国度</tspan> (<tspan class="latin">Jeh.-Elohim</tspan>)</text>
+  <text x="482" y="138" class="sans small" fill="#6E3030">核心律动：始终是“同一个国度”(<tspan class="latin">basileia</tspan>) 在堕落历史中经由张力层层展开</text>
+
+  <!-- MAIN SECTION LABEL -->
+  <text x="28" y="176" class="sans sec-label" fill="#1E3A5F">太初前提与堕落后救赎史中的三重国度形态</text>
+  <line x1="258" y1="172" x2="952" y2="172" stroke="#E4DEC9" stroke-width="1"/>
+
+  <!-- PROLOGUE: Genesis Creation (Pre-Fall) -->
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="192" width="142" height="280" rx="10" fill="#FBF6EA" stroke="#D5B97A" stroke-width="1.4"/>
+  </g>
+  <rect x="28" y="192" width="142" height="36" rx="10" fill="#EAD7AB"/>
+  <rect x="28" y="216" width="142" height="12" fill="#EAD7AB"/>
+  <text x="99" y="215" text-anchor="middle" class="serif box-title" fill="#5D3E0E">太初创造前提</text>
+
+  <text x="99" y="252" text-anchor="middle" class="latin" font-size="13" font-weight="700" fill="#7A5216">Elohim</text>
+  <text x="99" y="270" text-anchor="middle" class="sans box-sub" fill="#5D3E0E">未堕落的权能国度</text>
+  <line x1="48" y1="284" x2="150" y2="284" stroke="#DEC898" stroke-width="1"/>
+
+  <text x="99" y="308" text-anchor="middle" class="sans body">创世之初伊甸园</text>
+  <text x="99" y="328" text-anchor="middle" class="sans body">神权能直接统摄</text>
+  <text x="99" y="348" text-anchor="middle" class="sans body">人与造物主无间交通</text>
+
+  <rect x="42" y="376" width="114" height="74" rx="6" fill="#FFFFFF" stroke="#E3D0A4" stroke-width="1"/>
+  <text x="99" y="396" text-anchor="middle" class="sans badge" fill="#8A5A19">严格区隔</text>
+  <text x="99" y="416" text-anchor="middle" class="sans small">非旧约摩西神治</text>
+  <text x="99" y="434" text-anchor="middle" class="sans small">系救赎史前置起点</text>
+
+  <!-- FAULT LINE: Adam's Fall -->
+  <line x1="194" y1="192" x2="194" y2="472" stroke="#8C2D2D" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <rect x="173" y="294" width="42" height="78" rx="6" fill="#8C2D2D"/>
+  <text x="194" y="314" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">亚当</text>
+  <text x="194" y="331" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">堕落</text>
+  <line x1="181" y1="339" x2="207" y2="339" stroke="#F0B8B8" stroke-width="0.8"/>
+  <text x="194" y="354" text-anchor="middle" class="sans" font-size="9.5" fill="#FDE8E8">太初</text>
+  <text x="194" y="366" text-anchor="middle" class="sans" font-size="9.5" fill="#FDE8E8">断裂</text>
+
+  <!-- STAGE 1: Old Testament Theocracy -->
+  <g filter="url(#card-shadow)">
+    <rect x="220" y="192" width="214" height="280" rx="10" fill="#FFFDF8" stroke="#C99A49" stroke-width="1.5"/>
+  </g>
+  <rect x="220" y="192" width="214" height="44" rx="10" fill="#8A5A19"/>
+  <rect x="220" y="222" width="214" height="14" fill="#8A5A19"/>
+  <text x="327" y="213" text-anchor="middle" class="serif box-title" fill="#FFFFFF">第一重 · 旧约神治</text>
+  <text x="327" y="229" text-anchor="middle" class="sans" font-size="10.5" fill="#FCECD2">选民以色列与摩西律法（预备国度）</text>
+
+  <text x="327" y="258" text-anchor="middle" class="sans box-sub" fill="#7A4F13">堕落后的有形预备秩序</text>
+  <text x="327" y="276" text-anchor="middle" class="sans small">可见民族 · 地土 · 圣殿 · 外在律法</text>
+
+  <!-- Internal OT Tension Box -->
+  <rect x="234" y="290" width="186" height="166" rx="7" fill="#FDF6E7" stroke="#DFC086" stroke-width="1.1"/>
+  <text x="327" y="310" text-anchor="middle" class="sans badge" fill="#8C2D2D">旧约内部三重实质张力（死结）</text>
+  <line x1="248" y1="318" x2="406" y2="318" stroke="#E5CE9E" stroke-width="1"/>
+
+  <text x="246" y="338" class="sans body"><tspan font-weight="700" fill="#7A4F13">① 分别 ⇄ 普世：</tspan></text>
+  <text x="256" y="354" class="sans small">民族律法疆界装不下万国应许</text>
+
+  <text x="246" y="378" class="sans body"><tspan font-weight="700" fill="#7A4F13">② 生命 ⇄ 死刑：</tspan></text>
+  <text x="256" y="394" class="sans small">亚伯拉罕恩典应许 vs 摩西定死</text>
+
+  <text x="246" y="418" class="sans body"><tspan font-weight="700" fill="#7A4F13">③ 神治 ⇄ 破产：</tspan></text>
+  <text x="256" y="434" class="sans small">天然人屡次败坏，国度被夺去</text>
+  <text x="256" y="449" class="sans small" fill="#8C2D2D">（太 21:43 → 逼出唯一突破口）</text>
+
+  <!-- ARROW 1 -> 2 -->
+  <line x1="436" y1="332" x2="478" y2="332" stroke="#8C2D2D" stroke-width="2.2" marker-end="url(#arr-crimson)"/>
+  <text x="458" y="302" text-anchor="middle" class="sans arrow-lbl">十字架</text>
+  <text x="458" y="316" text-anchor="middle" class="sans arrow-lbl">五旬节</text>
+  <text x="458" y="352" text-anchor="middle" class="sans arrow-sub">承担死刑</text>
+  <text x="458" y="365" text-anchor="middle" class="sans arrow-sub">破除疆界</text>
+
+  <!-- STAGE 2: Christ & Spirit (Hidden Victory) -->
+  <g filter="url(#card-shadow)">
+    <rect x="484" y="192" width="222" height="280" rx="10" fill="#F7FAFD" stroke="#2D527C" stroke-width="1.8"/>
+  </g>
+  <rect x="484" y="192" width="222" height="44" rx="10" fill="#1E3A5F"/>
+  <rect x="484" y="222" width="222" height="14" fill="#1E3A5F"/>
+  <text x="595" y="213" text-anchor="middle" class="serif box-title" fill="#FFFFFF">第二重 · 基督与圣灵</text>
+  <text x="595" y="229" text-anchor="middle" class="sans" font-size="10.5" fill="#D5E5F5">奥秘中隐藏的得胜（教会时代）</text>
+
+  <!-- Mystery box -->
+  <rect x="498" y="248" width="194" height="68" rx="6" fill="#FFFFFF" stroke="#9EB7D1" stroke-width="1.1"/>
+  <text x="595" y="267" text-anchor="middle" class="sans badge" fill="#1E3A5F">不可穿破的信仰奥秘</text>
+  <text x="595" y="286" text-anchor="middle" class="sans small">基督神人二性 · 圣灵内住成圣</text>
+  <text x="595" y="303" text-anchor="middle" class="sans small" fill="#1E3A5F">十架已然决定性得胜（绝非半成品）</text>
+
+  <!-- Acute Eschatological Tension box -->
+  <rect x="498" y="328" width="194" height="128" rx="7" fill="#FAF0F0" stroke="#D9A7A7" stroke-width="1.2"/>
+  <text x="595" y="348" text-anchor="middle" class="sans badge" fill="#8C2D2D">现今世代的剧烈末世张力</text>
+  <line x1="512" y1="356" x2="678" y2="356" stroke="#E6C2C2" stroke-width="1"/>
+  <text x="595" y="376" text-anchor="middle" class="sans body" font-weight="700" fill="#8C2D2D">神国隐蔽不显 ⇄ 撒但公开张扬</text>
+  <text x="595" y="396" text-anchor="middle" class="sans small">灵魂已重生 ⇄ 身体必死、万有叹息</text>
+  <text x="595" y="414" text-anchor="middle" class="sans small">非文明渐进归主，终向敌基督崩塌</text>
+  <text x="595" y="434" text-anchor="middle" class="sans small" fill="#8C2D2D">（非圆满阶段 → 必引出公开解决之日）</text>
+
+  <!-- ARROW 2 -> 3 -->
+  <line x1="708" y1="332" x2="750" y2="332" stroke="#8C2D2D" stroke-width="2.2" marker-end="url(#arr-crimson)"/>
+  <text x="730" y="302" text-anchor="middle" class="sans arrow-lbl">荣耀再来</text>
+  <text x="730" y="316" text-anchor="middle" class="latin" font-size="10.5" fill="#8C2D2D">Parousia</text>
+  <text x="730" y="352" text-anchor="middle" class="sans arrow-sub">自上而下</text>
+  <text x="730" y="365" text-anchor="middle" class="sans arrow-sub">揭开隐藏</text>
+
+  <!-- STAGE 3: Kingdom of Glory & New Creation -->
+  <g filter="url(#card-shadow)">
+    <rect x="756" y="192" width="196" height="280" rx="10" fill="#F4FAF7" stroke="#2D6E5C" stroke-width="1.6"/>
+  </g>
+  <rect x="756" y="192" width="196" height="44" rx="10" fill="#1E5647"/>
+  <rect x="756" y="222" width="196" height="14" fill="#1E5647"/>
+  <text x="854" y="213" text-anchor="middle" class="serif box-title" fill="#FFFFFF">第三重 · 荣耀国度</text>
+  <text x="854" y="229" text-anchor="middle" class="sans" font-size="10.5" fill="#D2EFE6">隐藏得胜的公开彰显与终极新造</text>
+
+  <rect x="770" y="250" width="168" height="94" rx="6" fill="#FFFFFF" stroke="#A7CEC2" stroke-width="1.1"/>
+  <text x="854" y="269" text-anchor="middle" class="sans badge" fill="#1E5647">① 千禧年国度（门廊）</text>
+  <text x="854" y="289" text-anchor="middle" class="sans small">圣子的可见王权</text>
+  <text x="854" y="307" text-anchor="middle" class="sans small">属灵得胜充满以色列与列国</text>
+  <text x="854" y="325" text-anchor="middle" class="sans small">（末了叛乱仍显旧造败坏）</text>
+
+  <line x1="854" y1="346" x2="854" y2="365" stroke="#1E5647" stroke-width="1.5" marker-end="url(#arr-gold)"/>
+
+  <rect x="770" y="369" width="168" height="87" rx="6" fill="#E8F5F0" stroke="#7CB3A2" stroke-width="1.2"/>
+  <text x="854" y="388" text-anchor="middle" class="sans badge" fill="#1E5647">② 新天新地（永恒终局）</text>
+  <text x="854" y="407" text-anchor="middle" class="sans small">终末审判彻底清除撒但与恶</text>
+  <text x="854" y="425" text-anchor="middle" class="sans small">圣子交国与圣父（林前 15:28）</text>
+  <text x="854" y="443" text-anchor="middle" class="latin" font-size="11" font-weight="700" fill="#1E5647">Jehovah-Elohim</text>
+
+  <!-- BOTTOM RETURN ARC: Creation imbued with Redemption -->
+  <path d="M 854 474 C 854 532, 99 532, 99 476" fill="none" stroke="#9A6B22" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#arr-gold)"/>
+  <rect x="285" y="504" width="410" height="28" rx="14" fill="#FBF6EA" stroke="#D5B97A" stroke-width="1.1"/>
+  <text x="490" y="522" text-anchor="middle" class="sans small" fill="#6E4A11">终极归回：太初创造权能 (<tspan class="latin">Elohim</tspan>) 永远浸透救赎荣耀 (<tspan class="latin">Jehovah</tspan>)，而非原地复原</text>
+
+  <!-- Subtle Footer Note -->
+  <text x="490" y="553" text-anchor="middle" class="sans" font-size="10" fill="#7B8794">注：此图呈示索尔三部曲的宏观救赎史架构；其“内在/外在、隐藏/显现”图式系教学导览，不能穷尽道成肉身与圣灵工作的奥秘。</text>
+</svg>
