@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" role="img" aria-labelledby="t2 d2">
-  <title id="t2">“有限能否容纳无限”与历史动力学的拓扑结构</title>
-  <desc id="d2">统一以上方虚线表示无限与超越、下方实线表示有限与历史，依次对比改革宗平行不交、施瓦本历史动力学螺旋，以及蒂宾根分岔后双线的三种拓扑形态：双线塌缩合一（黑格尔）、守终末复活却借批判跳过旧地千禧年（霍夫曼、阿尔特豪斯与库尔曼）、上线高悬且十架纵贯令受造界形态跃升荣化（德里奇、施拉特至索尔）。</desc>
+  <title id="t2">救赎史的两种视野与蒂宾根分岔后的三种拓扑形态</title>
+  <desc id="d2">统一以上方虚线表示超越的永恒神圣作为、下方实线表示可见的受造历史进程，依次对比改革宗预表提升路径、德语救赎史历史动力学螺旋，以及蒂宾根分岔后双线的三种拓扑形态：双线塌缩合一（黑格尔）、守终末复活却借批判跳过旧地千禧年（霍夫曼、阿尔特豪斯与库尔曼）、上线高悬且十架纵贯令受造界形态跃升荣化（德里奇、施拉特至索尔）。</desc>
   <defs>
     <style>
       .serif { font-family: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", Georgia, serif; }
@@ -32,51 +32,51 @@
   <rect x="6" y="6" width="908" height="444" rx="10" fill="#FCFBF8" stroke="#E2DCD0" stroke-width="1.2"/>
 
   <!-- Title -->
-  <text x="460" y="35" text-anchor="middle" class="serif title">“有限能否容纳无限”与历史动力学的拓扑结构</text>
-  <text x="460" y="53" text-anchor="middle" class="sans tiny">全图统一约定：上方虚线 ＝ 无限 / 超越　　下方实线 ＝ 有限 / 历史</text>
+  <text x="460" y="35" text-anchor="middle" class="serif title">救赎史的两种视野与蒂宾根分岔后的三种拓扑形态</text>
+  <text x="460" y="53" text-anchor="middle" class="sans tiny">全图统一约定：上方虚线 ＝ 超越的神圣作为　　下方实线 ＝ 可见的受造历史</text>
 
   <!-- Subtle Column Dividers -->
   <line x1="234" y1="72" x2="234" y2="410" stroke="#E2DCD0" stroke-width="1" stroke-dasharray="4,4"/>
   <line x1="518" y1="72" x2="518" y2="410" stroke="#E2DCD0" stroke-width="1" stroke-dasharray="4,4"/>
 
   <!-- ========================================================= -->
-  <!-- COL 1: finitum non capax infiniti (Strict Parallels)      -->
+  <!-- COL 1: Typological Elevation (Reformed / Vos)             -->
   <!-- ========================================================= -->
-  <text x="120" y="88" text-anchor="middle" class="latin" font-size="12" font-weight="700" fill="#1E3A5F">finitum non capax</text>
-  <text x="120" y="106" text-anchor="middle" class="serif head" fill="#1E3A5F">有限不能容纳无限</text>
+  <text x="120" y="88" text-anchor="middle" class="serif head" fill="#1E3A5F">圣约—预表提升路径</text>
+  <text x="120" y="106" text-anchor="middle" class="sans tiny" fill="#3B536E">影儿指向实底 · 旧形态功成身退</text>
 
   <line x1="52" y1="186" x2="198" y2="186" stroke="#1E3A5F" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#a-muted)"/>
-  <text x="44" y="190" text-anchor="end" class="serif tiny" fill="#1E3A5F" font-weight="700">无限</text>
+  <text x="44" y="190" text-anchor="end" class="serif tiny" fill="#1E3A5F" font-weight="700">超越</text>
 
   <line x1="52" y1="286" x2="198" y2="286" stroke="#1A1D21" stroke-width="1.6" marker-end="url(#a-ink)"/>
-  <text x="44" y="290" text-anchor="end" class="serif tiny" fill="#1A1D21" font-weight="700">有限</text>
+  <text x="44" y="290" text-anchor="end" class="serif tiny" fill="#1A1D21" font-weight="700">受造</text>
 
   <line x1="78" y1="280" x2="78" y2="196" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="2.5,2.5" marker-end="url(#a-muted)"/>
   <line x1="168" y1="280" x2="168" y2="196" stroke="#6B7280" stroke-width="1.1" stroke-dasharray="2.5,2.5" marker-end="url(#a-muted)"/>
-  <text x="123" y="233" text-anchor="middle" class="sans tiny" fill="#3B536E">记号 · 预表指向</text>
-  <text x="123" y="248" text-anchor="middle" class="sans tiny">平行不相交</text>
+  <text x="123" y="233" text-anchor="middle" class="sans tiny" fill="#3B536E">记号 · 预表提升</text>
+  <text x="123" y="248" text-anchor="middle" class="sans tiny">清晰界线</text>
 
-  <text x="120" y="348" text-anchor="middle" class="serif navy">清晰边界</text>
+  <text x="120" y="348" text-anchor="middle" class="serif navy">严守边界</text>
   <text x="120" y="366" text-anchor="middle" class="sans tiny">改革宗 · 霍志恒</text>
 
   <!-- ========================================================= -->
-  <!-- COL 2: finitum capax infiniti (Dynamics Spiral -> Crisis) -->
+  <!-- COL 2: German Heilsgeschichte Dynamics -> Crisis          -->
   <!-- ========================================================= -->
-  <text x="376" y="88" text-anchor="middle" class="latin" font-size="12" font-weight="700" fill="#9B2C2C">finitum capax infiniti</text>
-  <text x="376" y="106" text-anchor="middle" class="serif head" fill="#9B2C2C">有限能容纳无限（历史动力学）</text>
+  <text x="376" y="88" text-anchor="middle" class="serif head" fill="#9B2C2C">德语救赎史动力学</text>
+  <text x="376" y="106" text-anchor="middle" class="sans tiny" fill="#9B2C2C">神圣作为切入历史 · 指向受造荣化</text>
 
   <line x1="274" y1="186" x2="494" y2="186" stroke="#C5B9A3" stroke-width="1" stroke-dasharray="4,4"/>
-  <text x="266" y="190" text-anchor="end" class="serif tiny" fill="#9B2C2C" font-weight="700">无限</text>
+  <text x="266" y="190" text-anchor="end" class="serif tiny" fill="#9B2C2C" font-weight="700">超越</text>
 
   <line x1="274" y1="286" x2="494" y2="286" stroke="#1A1D21" stroke-width="1.5"/>
-  <text x="266" y="290" text-anchor="end" class="serif tiny" fill="#1A1D21" font-weight="700">有限</text>
+  <text x="266" y="290" text-anchor="end" class="serif tiny" fill="#1A1D21" font-weight="700">受造</text>
 
   <path d="M 274 186 C 298 186, 304 276, 326 286" fill="none" stroke="#9B2C2C" stroke-width="1.9"/>
   <path d="M 326 286 C 350 300, 368 256, 354 236 C 340 218, 324 252, 350 286 C 380 322, 428 248, 410 218 C 392 190, 376 244, 418 272 C 446 288, 472 272, 492 246" fill="none" stroke="#9B2C2C" stroke-width="1.9" marker-end="url(#a-red)"/>
 
   <circle cx="326" cy="286" r="3.8" fill="#FCFBF8" stroke="#9B2C2C" stroke-width="2"/>
-  <text x="320" y="309" text-anchor="middle" class="sans accent" font-size="10">驻留</text>
-  <text x="382" y="170" text-anchor="middle" class="sans tiny" fill="#9B2C2C">撑破 · 承接 · 推进</text>
+  <text x="320" y="309" text-anchor="middle" class="sans accent" font-size="10">切入</text>
+  <text x="382" y="170" text-anchor="middle" class="sans tiny" fill="#9B2C2C">张力 · 承接 · 推进</text>
 
   <circle cx="498" cy="240" r="5" fill="#9B2C2C"/>
   <text x="470" y="218" text-anchor="middle" class="serif accent" font-size="11">暗礁</text>
@@ -89,7 +89,7 @@
   <!-- COL 3: THREE TOPOLOGICAL FATES OF THE SAME TWO LINES      -->
   <!-- ========================================================= -->
   <text x="714" y="88" text-anchor="middle" class="serif head">蒂宾根分岔后：同一双线的三种拓扑形态</text>
-  <text x="714" y="105" text-anchor="middle" class="sans tiny">（非高低排序，而是三种不同的“无限 / 有限”关系）</text>
+  <text x="714" y="105" text-anchor="middle" class="sans tiny">（非高低排序，而是三种不同的“超越 / 受造历史”关系）</text>
 
   <!-- FATE 1: Collapse into one line (Hegel / Schelling) -->
   <g transform="translate(542, 126)">
