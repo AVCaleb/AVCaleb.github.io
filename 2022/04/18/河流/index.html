@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   <script defer src="/journal/vendor/mathjax/tex-svg.js"></script>
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>河流</h1><p class="article-byline">A. V. Caleb<span>约 2 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="/journal/covers/714351a61d916b31.webp" alt="《河流》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%B2%B3%E5%BA%8A%E6%BC%94%E5%8F%98"><span class="toc-text">河床演变</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BB%E8%A6%81%E5%9B%A0%E7%B4%A0"><span class="toc-text">主要因素</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%9C%BF%E8%9C%92%E5%9E%8B%E6%B2%B3%E9%81%93"><span class="toc-text">蜿蜒型河道</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%86%E6%B1%8A%E5%9E%8B%E6%B2%B3%E6%B5%81"><span class="toc-text">分汊型河流</span></a></li></ol></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%B2%B3%E5%BA%8A%E6%BC%94%E5%8F%98"><span class="toc-text">河床演变</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BB%E8%A6%81%E5%9B%A0%E7%B4%A0"><span class="toc-text">主要因素</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E8%9C%BF%E8%9C%92%E5%9E%8B%E6%B2%B3%E9%81%93"><span class="toc-text">蜿蜒型河道</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%86%E6%B1%8A%E5%9E%8B%E6%B2%B3%E6%B5%81"><span class="toc-text">分汊型河流</span></a></li></ol></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body">
 <h2 id="河床演变">河床演变</h2>
 <h3 id="主要因素">主要因素</h3>
@@ -108,6 +109,23 @@ C}F_2(\eta)]
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Marine-Science/">Marine Science ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2022/04/18/%E6%B2%B3%E6%B5%81/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2022/04/19/2022419-%E6%B8%AF%E5%8F%A3%E8%A7%84%E5%88%92%E4%B8%8E%E5%B8%83%E7%BD%AE%E5%A4%8D%E4%B9%A0/"><span>← 较新的文章</span><strong>港口规划与布置复习</strong></a><a href="/2022/04/12/MarineDynamic/"><span>较早的文章 →</span><strong>Marine Dynamic</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>

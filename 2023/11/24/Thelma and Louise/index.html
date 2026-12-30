@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>《末路狂花》——意识形态的机制</h1><p class="article-byline">A. V. Caleb<span>约 3 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="/journal/covers/a780afc8cd009389.webp" alt="《《末路狂花》——意识形态的机制》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body">
 <p>女性主义电影常常能很好地揭示的意识形态机制。女性（或许尤其是在美国？）常常是社会性的，而非生理性的，所以女性主义电影相较于其他电影总是得花上大量的、甚至全部的精力应付着构筑着女性身份的意识形态。人们为了方便，称之为男权。</p>
 <p>《末路狂花》之所以能不同于一般的在意识形态中纠缠、争斗的电影，是因为路易斯朝哈伦开了一枪，直接把意识形态的税吏送进了裹尸包中。换句话说，为什么我们在路易斯开枪之前会觉得这部电影无甚出彩甚至略显乏味？因为这种只是在意识形态的蛛网中慌乱地拳打脚踢的电影到处都有。然而，当路易斯的枪响之后，意识形态的水彩开始融化，大对体（the
@@ -82,6 +83,23 @@ Other）被撕开一个口子，主体也被撕开一个口子。</p>
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Anthropology/">人类学 ↗</a><a href="/tags/film/">Film ↗</a><a href="/tags/Aesthetic/">Aesthetic ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2023/11/24/Thelma%20and%20Louise/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2023/11/24/RomanFourQuestions/"><span>← 较新的文章</span><strong>恩典的曙光：罗马书的四个问题</strong></a><a href="/2023/11/21/ST24/"><span>较早的文章 →</span><strong>论神的护理（二）：护理的主动性、神的同工（concourse）的先在性、预定原理纲要</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>

@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>关于卡尔·巴特（Karl Barth）</h1><p class="article-byline">A. V. Caleb<span>约 4 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="/img/Barth.jpg" alt="《关于卡尔·巴特（Karl Barth）》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body"><p><strong>这里依循着曾劭恺的《黑格尔与现代西方本体论》，其中斜体为评论</strong></p>
 <ol type="1">
 <li><p>预定论问题。预定乃是不可直观、感知的，只有以信心达致对其的知识，从而，预定既非构成性的，便不可以康德的非独断论方法确证，亦而在某种程度上处于知性的理解之外，所以时常看起来与同样不可确证的自由意志处于二律背反中。康德的二律背反的原因是理念或物自体世界所以处理的范畴不能独断地说等同于现象界的范畴，从而以现象界的范畴处理时会发生范畴机能的奔溃。</p></li>
@@ -75,6 +76,23 @@ Be）有目的性的规划（我们于世界终末终将成为的形态），但
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Anthropology/">人类学 ↗</a><a href="/tags/Theology/">神学 ↗</a><a href="/tags/Ontology/">Ontology ↗</a><a href="/tags/Metaphysics/">Metaphysics ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2021/12/30/The%20Ontology%20of%20Karl%20Barth/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2022/01/13/tensor/"><span>← 较新的文章</span><strong>The Fundamental Elements of Tensor(未完)</strong></a><a href="/2021/12/11/hello-world/"><span>较早的文章 →</span><strong>阅读的人类学意义</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>

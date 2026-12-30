@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>圣</h1><p class="article-byline">A. V. Caleb<span>约 3 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="/journal/covers/dc94104ffb7cf3d9.webp" alt="《圣》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body"><p>圣的问题向来是复杂的，因为对于人来说很难完全明白到底什么是圣的。</p>
 <p>在摩西五经中，有许多关于圣的与俗的分别的条例。</p>
 <blockquote>
@@ -103,6 +104,23 @@ to change.(James1:17 ESV)</p>
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Theology/">神学 ↗</a><a href="/tags/Soteriology/">Soteriology ↗</a><a href="/tags/Anthropology/">人类学 ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2022/03/05/%E5%9C%A3/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2022/03/08/%E5%9F%BA%E7%9D%A3%E6%98%AF%E4%B8%BA%E5%85%A8%E4%B8%96%E7%95%8C%E6%AD%BB%E5%90%97/"><span>← 较新的文章</span><strong>Is Christ&#39;s death for the whole world?</strong></a><a href="/2022/02/20/%E5%85%88%E7%9F%A5%E7%9A%84%E7%81%B5%E6%98%AF%E9%A1%BA%E6%9C%8D%E5%85%88%E7%9F%A5%E7%9A%84/"><span>较早的文章 →</span><strong>先知的灵是顺服先知的</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>

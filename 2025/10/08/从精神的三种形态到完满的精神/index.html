@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>从精神的三种形态到完满的精神</h1><p class="article-byline">A. V. Caleb<span>约 5 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="https://files.seeusercontent.com/2026/10/31/M7rq/pasted-image-1793427443350.png" alt="《从精神的三种形态到完满的精神》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body">
 <p>按语：这里所述的是如何从精神的三种形态出发认识到完满精神的存在，其中的要点在于1）自在的精神行动、展现要求着其必须是自为的2）自为与自在对立，因此必须为第三种形态所统一3）统一本身是一种扬弃，但真正的精神应该是贯穿三个阶段的真正的底层现实，即完满的精神，在黑格尔的《逻辑学》中，这称为无限性。</p>
 <p>为了明确区分精神的第三形态与精神本身，谢林将第三形态视作精神本身发展的终点，但同时是自由精神的开端。</p>
@@ -71,6 +72,23 @@
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Philosophy/">哲学 ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2025/10/08/%E4%BB%8E%E7%B2%BE%E7%A5%9E%E7%9A%84%E4%B8%89%E7%A7%8D%E5%BD%A2%E6%80%81%E5%88%B0%E5%AE%8C%E6%BB%A1%E7%9A%84%E7%B2%BE%E7%A5%9E/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2026/01/30/%E7%A5%9E%E5%9C%A8%E4%BA%BA%E8%BA%AB%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%BF%83%E7%9A%84%E5%BF%83%E6%84%BF/"><span>← 较新的文章</span><strong>神在人身上的中心的心愿</strong></a><a href="/2025/10/07/%E8%B0%A2%E6%9E%97%E8%AE%BA%E5%88%9B%E4%B8%96%E7%9A%84%E5%8A%A8%E5%9B%A0/"><span>较早的文章 →</span><strong>谢林论创世的动因</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>

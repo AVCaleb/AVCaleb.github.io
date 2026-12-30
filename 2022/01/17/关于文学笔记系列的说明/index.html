@@ -15,6 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="/journal/img/favicon.svg">
   <link rel="stylesheet" href="/journal/css/site.css">
   <link rel="stylesheet" href="/journal/css/reader.css">
+  <link rel="stylesheet" href="/journal/vendor/waline/waline.css">
   <script defer src="/journal/js/site.js"></script>
   
 <meta name="generator" content="Hexo 6.3.0">
@@ -58,7 +59,7 @@
 <h1>对文学笔记系列的说明</h1><p class="article-byline">A. V. Caleb<span>约 1 分钟阅读</span></p></header>
 <figure class="article-cover"><img src="/img/share1.jpg" alt="《对文学笔记系列的说明》文章头图" fetchpriority="high"></figure>
 <div class="reader-layout">
-  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
+  <aside class="article-aside"><details class="article-toc" open><summary>本文目录 <span aria-hidden="true">⌄</span></summary><nav aria-label="本文目录"><a href="#article-body">阅读全文 ↓</a></nav></details><div class="reader-aside-links"><a href="#comments">前往留言 ↓</a><a href="/archives/">返回归档 ↗</a><a href="#top">回到篇首 ↑</a></div></aside>
   <div class="article-column"><article class="prose" id="article-body"><p>我厌弃文学已经许久了。</p>
 <p>但近日因为新开了这个网站，觉得将旧日于课上的摘抄放上来也是有趣的乐事。</p>
 <p>总的来说，中文系所有的必修的文学课，属中国古代文学（元明清）最有深度，同时也是真正的有力的体系的建构。在我读中国古代文学的时候，还是由中文系的叶晔老师授课，他那时很注重对文本实体的接触。后来想起，若是论及中文系可说道的精神，这便是为数不多的之一。现在，我先把当时上叶晔老师的课时所记的笔记放上来。</p>
@@ -80,6 +81,23 @@ A. V. Caleb
 </article>
     <footer class="article-end"><nav class="article-tags" aria-label="本文标签"><a href="/tags/Literature/">文学 ↗</a><a href="/tags/Aesthetic/">Aesthetic ↗</a></nav><p>作者：A. V. Caleb · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p><p class="article-permalink"><a href="https://avcaleb.github.io/2022/01/17/%E5%85%B3%E4%BA%8E%E6%96%87%E5%AD%A6%E7%AC%94%E8%AE%B0%E7%B3%BB%E5%88%97%E7%9A%84%E8%AF%B4%E6%98%8E/">本文永久链接 ↗</a></p></footer>
     <nav class="adjacent-posts" aria-label="相邻文章"><a href="/2022/01/20/20220120-%E5%AF%B9%E4%B8%80%E7%AF%87%E2%80%9C%E4%BB%A4%E4%BA%BA%E4%BD%9C%E5%91%95%E2%80%9D%E7%9A%84%E6%96%87%E7%AB%A0%E7%9A%84%E8%AF%84%E8%AE%BA/"><span>← 较新的文章</span><strong>对一篇“令人作呕”的文章的评论</strong></a><a href="/2022/01/13/tensor/"><span>较早的文章 →</span><strong>The Fundamental Elements of Tensor(未完)</strong></a></nav>
+    
+<section class="article-comments" id="comments" aria-labelledby="comments-heading">
+  <div class="comments-heading">
+    <h2 id="comments-heading">读者留言</h2>
+    <p>无需注册，填写昵称即可发表；支持 Markdown 语法。</p>
+  </div>
+  <div id="waline"></div>
+  <noscript><p class="comments-noscript">请启用浏览器 JavaScript 以查看与发表留言。</p></noscript>
+</section>
+<script type="module">
+  import { init } from "/journal/vendor/waline/waline.js";
+  const options = {"el":"#waline","serverURL":"https://waline-coral-psi.vercel.app","lang":"zh-CN","meta":["nick","mail","link"],"requiredMeta":["nick"],"pageSize":10,"login":"enable","imageUploader":false,"search":false,"emoji":false,"reaction":false,"pageview":false,"copyright":false,"locale":{"placeholder":"欢迎留下你的想法与指正（填写昵称即可，无需注册）……"}};
+  options.path = window.location.pathname.replace(/index\.html$/, '');
+  init(options);
+</script>
+
+
   </div>
 </div>
 </main>
